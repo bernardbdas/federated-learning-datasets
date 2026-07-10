@@ -1,5 +1,5 @@
 def main():
-    print("Hello from federated-learning-datasets!")
+    print("Hello from practice-flwr!")
 
 
 if __name__ == "__main__":
